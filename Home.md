@@ -1,5 +1,5 @@
-# How can I help debugging?
-You need to get a debug build which has enabled logging. You can have this installed in parallel with your regular version. The app is then called `[DBG]Material Player`.
-Then try to perform what you think is not working. After that just go back to the main screen. In the top right corner is an options in the settings to send logs.
+# Why doesn't MAP support xyz Media Format?
+Material Audiobook Player uses the media formats supported by the Android platform. 
 
-![Shows where to find the log (in the top right)](https://github.com/PaulWoitaschek/MaterialAudiobookPlayer/raw/develop/assets/img/log-menu.png)
+You can see the currently supported file extensions [here](https://github.com/PaulWoitaschek/MaterialAudiobookPlayer/blob/develop/audiobook/src/main/java/de/ph1b/audiobook/misc/FileRecognition.kt). 
+If a file does not show up even though it should its most likely damaged or not supported by your version of Android at all.
