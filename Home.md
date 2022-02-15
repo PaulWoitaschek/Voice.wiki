@@ -6,3 +6,9 @@ If a file does not show up even though it should its most likely damaged or not 
 
 # Why isn't feature xyz in the app?
 My first design principle is minimalism. So no setting / UI component that I don't think is absolutely necessary will reach the app.
+
+# How can I join the beta?
+
+To join the public beta you can either:
+* [Join from the Web](https://play.google.com/store/apps/details?id=de.ph1b.audiobook)
+* [Join through Google Play](https://play.google.com/apps/testing/de.ph1b.audiobook)
