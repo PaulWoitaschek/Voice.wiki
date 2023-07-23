@@ -12,3 +12,7 @@ My first design principle is minimalism. So no setting / UI component that is ab
 To join the public beta you can either:
 * [Join from the Web](https://play.google.com/store/apps/details?id=de.ph1b.audiobook)
 * [Join through Google Play](https://play.google.com/apps/testing/de.ph1b.audiobook)
+
+# What's the last version supporting Android 7
+
+[Version 6.0.10](https://github.com/PaulWoitaschek/Voice/releases/tag/6.0.10)
