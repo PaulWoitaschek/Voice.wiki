@@ -1,3 +1,6 @@
+# What kind of sort critera are used when scanning folders?
+???
+
 # Why doesn't Voice support xyz Media Format?
 Voice uses the media formats supported by the Android platform. 
 
